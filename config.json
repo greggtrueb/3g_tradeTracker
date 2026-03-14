@@ -1,0 +1,9 @@
+{
+  "database": {
+    "type": "sqlite",
+    "path": "data/database.db"
+  },
+  "import": {
+    "auto_create": true
+  }
+}

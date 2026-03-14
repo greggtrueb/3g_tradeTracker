@@ -1,0 +1,4 @@
+# No external dependencies required for basic functionality
+# But here are some optional ones for production use:
+# pandas>=1.3.0  # For more robust CSV handling
+# click>=8.0.0   # Alternative CLI framework (optional)
